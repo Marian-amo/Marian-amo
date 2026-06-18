@@ -105,12 +105,14 @@ I build end-to-end machine learning systems grounded in real-world African data 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Marian-amo&show_icons=true&theme=default&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Marian-amo&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
   &nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marian-amo&layout=compact&hide_border=true" height="165"/>
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Marian-amo&hide_border=true" />
+</p>
 
 ## 📫 Let's connect
 
