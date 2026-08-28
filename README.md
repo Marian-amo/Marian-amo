@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/marian-amondi-0a3530291"><img src="https://img.shields.io/badge/LinkedIn-Marian%20Amondi-0A66C2?style=flat&logo=linkedin"/></a>
   <a href="https://pesa-salama-classifier-app.streamlit.app/"><img src="https://img.shields.io/badge/Live%20App-Pesa%20Salama-FF4B4B?style=flat&logo=streamlit"/></a>
-  <a href="mailto:marianamoni15@gmail.com"><img src="https://img.shields.io/badge/Email-marianamoni15%40gmail.com-D14836?style=flat&logo=gmail"/></a>
+  <a href="mailto:marianamoni15@gmail.com"><img src="https://img.shields.io/badge/Email-marianamondi15%40gmail.com-D14836?style=flat&logo=gmail"/></a>
   <img src="https://img.shields.io/badge/Available-Remote%20%26%20Freelance-22c55e?style=flat"/>
 </p>
 
