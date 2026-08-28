@@ -120,4 +120,4 @@ I'm actively looking for **data science roles, ML engineering, and research anal
 
 - 💼 [LinkedIn](https://linkedin.com/in/marian-amondi-0a3530291)
 - 🌐 [Live Project — Pesa Salama](https://pesa-salama-classifier-app.streamlit.app/)
-- 📧 [marianamoni15@gmail.com](mailto:marianamoni15@gmail.com)
+- 📧 [marianamoni15@gmail.com](mailto:marianamondi15@gmail.com)
